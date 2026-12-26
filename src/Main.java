@@ -1,0 +1,19 @@
+import java.util.Arrays;
+
+public class Main {
+    public static void main(String[] args) {
+        assert Arrays.equals(Solutions.twoSum(new int[]{2, 7, 11, 15}, 9), new int[]{0, 1});
+        assert Solutions.maxSubArray(new int[]{-2, 1, -3, 4, -1, 2, 1, -5, 4}) == 6;
+        assert Solutions.binarySearch(new int[]{1, 3, 5, 7, 9}, 7) == 3;
+        assert Solutions.binarySearch(new int[]{1, 3, 5}, 4) == -1;
+        assert Solutions.isPalindrome("A man, a plan, a canal: Panama");
+        assert !Solutions.isPalindrome("race a car");
+        assert Arrays.deepEquals(
+            Solutions.mergeIntervals(new int[][]{{1, 3}, {2, 6}, {8, 10}}),
+            new int[][]{{1, 6}, {8, 10}});
+        int[] nums = {0, 1, 0, 3, 12};
+        Solutions.moveZeroes(nums);
+        assert Arrays.equals(nums, new int[]{1, 3, 12, 0, 0});
+        System.out.println("All DSA tests passed.");
+    }
+}
