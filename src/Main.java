@@ -14,6 +14,12 @@ public class Main {
         int[] nums = {0, 1, 0, 3, 12};
         Solutions.moveZeroes(nums);
         assert Arrays.equals(nums, new int[]{1, 3, 12, 0, 0});
+        assert Solutions.isValidParentheses("()[]{}");
+        assert !Solutions.isValidParentheses("(]");
+        assert Solutions.maxProfit(new int[]{7, 1, 5, 3, 6, 4}) == 5;
+        assert Solutions.maxProfit(new int[]{7, 6, 4, 3, 1}) == 0;
+        assert Solutions.lengthOfLongestSubstring("abcabcbb") == 3;
+        assert Solutions.lengthOfLongestSubstring("bbbbb") == 1;
         System.out.println("All DSA tests passed.");
     }
 }

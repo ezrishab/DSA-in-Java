@@ -60,4 +60,40 @@ public class Solutions {
         for (int n : nums) if (n != 0) nums[insert++] = n;
         while (insert < nums.length) nums[insert++] = 0;
     }
+
+    public static boolean isValidParentheses(String s) {
+        Deque<Character> stack = new ArrayDeque<>();
+        for (char c : s.toCharArray()) {
+            if (c == '(' || c == '{' || c == '[') {
+                stack.push(c);
+            } else {
+                if (stack.isEmpty()) return false;
+                char open = stack.pop();
+                if ((c == ')' && open != '(') || (c == '}' && open != '{') || (c == ']' && open != '['))
+                    return false;
+            }
+        }
+        return stack.isEmpty();
+    }
+
+    public static int maxProfit(int[] prices) {
+        int minPrice = Integer.MAX_VALUE, best = 0;
+        for (int price : prices) {
+            minPrice = Math.min(minPrice, price);
+            best = Math.max(best, price - minPrice);
+        }
+        return best;
+    }
+
+    public static int lengthOfLongestSubstring(String s) {
+        Map<Character, Integer> lastSeen = new HashMap<>();
+        int left = 0, best = 0;
+        for (int right = 0; right < s.length(); right++) {
+            char c = s.charAt(right);
+            if (lastSeen.containsKey(c)) left = Math.max(left, lastSeen.get(c) + 1);
+            lastSeen.put(c, right);
+            best = Math.max(best, right - left + 1);
+        }
+        return best;
+    }
 }

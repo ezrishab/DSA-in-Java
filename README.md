@@ -5,7 +5,7 @@ Data Structures & Algorithms practice in Java — clean solutions with the appro
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
 ## Features
-- 6 placement-level problems solved in plain Java (no external libraries)
+- 9 placement-level problems solved in plain Java (no external libraries)
 - Approach and complexity explained below for every problem
 - Test cases in `Main.java` verify every solution
 
@@ -22,6 +22,9 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 | 4 | Valid Palindrome | Two pointers from both ends, skipping non-alphanumeric characters, case-insensitive | O(n) | O(1) |
 | 5 | Merge Intervals | Sort by start time, then merge overlapping intervals in one pass | O(n log n) | O(n) |
 | 6 | Move Zeroes | Two pointers: copy non-zero values forward, fill the rest with zeroes | O(n) | O(1) |
+| 7 | Valid Parentheses | Push opening brackets on a stack; every closing bracket must match the top | O(n) | O(n) |
+| 8 | Best Time to Buy and Sell Stock | Track the minimum price so far and the best profit from selling today | O(n) | O(1) |
+| 9 | Longest Substring Without Repeating Characters | Sliding window with a HashMap of last seen index for each character | O(n) | O(n) |
 
 ## How to run
 ```bash
@@ -39,7 +42,6 @@ src/
 
 ## Future scope
 - Linked List (reverse, cycle detection)
-- Stack & Queue problems
 - Recursion & backtracking
 - Trees (traversals, height, BST search)
 - Dynamic programming basics
