@@ -1,33 +1,52 @@
 # DSA in Java
 
-Data Structures & Algorithms practice in Java — clean solutions with the approach and time/space complexity written for every problem. Useful for BCA/BTech placement preparation.
+Data Structures & Algorithms practice in Java — clean solutions with the approach and time/space complexity explained for every problem. Useful for BCA/BTech placement preparation.
 
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
-## Problems
+## Features
+- 6 placement-level problems solved in plain Java (no external libraries)
+- Approach and complexity explained below for every problem
+- Test cases in `Main.java` verify every solution
 
-| # | Problem | Topic | Complexity |
-|---|---|---|---|
-| 1 | Two Sum | HashMap | O(n) |
-| 2 | Maximum Subarray (Kadane) | Arrays | O(n) |
-| 3 | Binary Search | Searching | O(log n) |
-| 4 | Valid Palindrome | Two pointers | O(n) |
-| 5 | Merge Intervals | Sorting | O(n log n) |
-| 6 | Move Zeroes | Two pointers | O(n) |
+## Tech stack
+- Java (collections: HashMap, Arrays, sorting)
 
-## Run
+## Problems and approach
 
+| # | Problem | Approach | Time | Space |
+|---|---|---|---|---|
+| 1 | Two Sum | Store seen values in a HashMap; for each number check if `target - num` was already seen | O(n) | O(n) |
+| 2 | Maximum Subarray (Kadane) | Track best subarray ending at current index; restart when it goes negative | O(n) | O(1) |
+| 3 | Binary Search | Halve the search range on a sorted array until found or empty | O(log n) | O(1) |
+| 4 | Valid Palindrome | Two pointers from both ends, skipping non-alphanumeric characters, case-insensitive | O(n) | O(1) |
+| 5 | Merge Intervals | Sort by start time, then merge overlapping intervals in one pass | O(n log n) | O(n) |
+| 6 | Move Zeroes | Two pointers: copy non-zero values forward, fill the rest with zeroes | O(n) | O(1) |
+
+## How to run
 ```bash
 cd src
 javac Main.java Solutions.java
 java Main
 ```
 
-All solutions are verified by the test cases in `Main.java`.
+## Project structure
+```
+src/
+  Solutions.java   All problem solutions
+  Main.java        Test cases that verify the solutions
+```
 
-## Roadmap
-- [ ] Linked List (reverse, cycle detection)
-- [ ] Stack & Queue problems
-- [ ] Recursion & backtracking
-- [ ] Trees (traversals, height, BST search)
-- [ ] Dynamic programming basics
+## Future scope
+- Linked List (reverse, cycle detection)
+- Stack & Queue problems
+- Recursion & backtracking
+- Trees (traversals, height, BST search)
+- Dynamic programming basics
+
+## Author
+
+**Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna (2024–2027). Open to internships and entry-level IT roles.
+
+- GitHub: https://github.com/ezrishab
+- LinkedIn: https://www.linkedin.com/in/ezrishab/

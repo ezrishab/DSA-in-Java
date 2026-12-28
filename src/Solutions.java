@@ -2,7 +2,6 @@ import java.util.*;
 
 public class Solutions {
 
-    /** Two Sum: return indices of two numbers that add up to target. O(n) time, O(n) space. */
     public static int[] twoSum(int[] nums, int target) {
         Map<Integer, Integer> seen = new HashMap<>();
         for (int i = 0; i < nums.length; i++) {
@@ -13,7 +12,6 @@ public class Solutions {
         return new int[]{};
     }
 
-    /** Maximum subarray sum (Kadane's algorithm). O(n) time, O(1) space. */
     public static int maxSubArray(int[] nums) {
         int best = nums[0], current = nums[0];
         for (int i = 1; i < nums.length; i++) {
@@ -23,7 +21,6 @@ public class Solutions {
         return best;
     }
 
-    /** Binary search on a sorted array. Returns index or -1. O(log n). */
     public static int binarySearch(int[] nums, int target) {
         int lo = 0, hi = nums.length - 1;
         while (lo <= hi) {
@@ -34,7 +31,6 @@ public class Solutions {
         return -1;
     }
 
-    /** Valid palindrome ignoring case and non-alphanumeric characters. O(n). */
     public static boolean isPalindrome(String s) {
         int i = 0, j = s.length() - 1;
         while (i < j) {
@@ -46,7 +42,6 @@ public class Solutions {
         return true;
     }
 
-    /** Merge overlapping intervals. O(n log n). */
     public static int[][] mergeIntervals(int[][] intervals) {
         Arrays.sort(intervals, Comparator.comparingInt(a -> a[0]));
         List<int[]> merged = new ArrayList<>();
@@ -60,7 +55,6 @@ public class Solutions {
         return merged.toArray(new int[0][]);
     }
 
-    /** Move all zeroes to the end, keeping order. O(n), in place. */
     public static void moveZeroes(int[] nums) {
         int insert = 0;
         for (int n : nums) if (n != 0) nums[insert++] = n;
