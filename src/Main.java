@@ -20,6 +20,16 @@ public class Main {
         assert Solutions.maxProfit(new int[]{7, 6, 4, 3, 1}) == 0;
         assert Solutions.lengthOfLongestSubstring("abcabcbb") == 3;
         assert Solutions.lengthOfLongestSubstring("bbbbb") == 1;
+        Solutions.ListNode head = new Solutions.ListNode(1);
+        head.next = new Solutions.ListNode(2);
+        head.next.next = new Solutions.ListNode(3);
+        Solutions.ListNode reversed = Solutions.reverseList(head);
+        assert reversed.val == 3;
+        assert reversed.next.val == 2;
+        assert reversed.next.next.val == 1;
+        assert reversed.next.next.next == null;
+        assert Solutions.reverseList(new Solutions.ListNode(5)).val == 5;
+        assert Solutions.reverseList(null) == null;
         System.out.println("All DSA tests passed.");
     }
 }

@@ -5,12 +5,12 @@ Data Structures & Algorithms practice in Java — clean solutions with the appro
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
 ## Features
-- 9 placement-level problems solved in plain Java (no external libraries)
+- 10 placement-level problems solved in plain Java (no external libraries)
 - Approach and complexity explained below for every problem
 - Test cases in `Main.java` verify every solution
 
 ## Tech stack
-- Java (collections: HashMap, Arrays, sorting)
+- Java (collections: HashMap, Arrays, sorting; linked lists)
 
 ## Problems and approach
 
@@ -25,12 +25,13 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 | 7 | Valid Parentheses | Push opening brackets on a stack; every closing bracket must match the top | O(n) | O(n) |
 | 8 | Best Time to Buy and Sell Stock | Track the minimum price so far and the best profit from selling today | O(n) | O(1) |
 | 9 | Longest Substring Without Repeating Characters | Sliding window with a HashMap of last seen index for each character | O(n) | O(n) |
+| 10 | Reverse Linked List | Walk the list once, flipping each node's `next` pointer to the previous node | O(n) | O(1) |
 
 ## How to run
 ```bash
 cd src
 javac Main.java Solutions.java
-java Main
+java -ea Main
 ```
 
 ## Project structure
@@ -41,7 +42,7 @@ src/
 ```
 
 ## Future scope
-- Linked List (reverse, cycle detection)
+- Linked List cycle detection (Floyd's tortoise and hare)
 - Recursion & backtracking
 - Trees (traversals, height, BST search)
 - Dynamic programming basics
