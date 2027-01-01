@@ -30,6 +30,22 @@ public class Main {
         assert reversed.next.next.next == null;
         assert Solutions.reverseList(new Solutions.ListNode(5)).val == 5;
         assert Solutions.reverseList(null) == null;
+        assert !Solutions.hasCycle(null);
+        assert !Solutions.hasCycle(new Solutions.ListNode(1));
+        Solutions.ListNode selfLoop = new Solutions.ListNode(1);
+        selfLoop.next = selfLoop;
+        assert Solutions.hasCycle(selfLoop);
+        Solutions.ListNode cycleHead = new Solutions.ListNode(3);
+        cycleHead.next = new Solutions.ListNode(2);
+        cycleHead.next.next = new Solutions.ListNode(0);
+        cycleHead.next.next.next = new Solutions.ListNode(-4);
+        cycleHead.next.next.next.next = cycleHead.next;
+        assert Solutions.hasCycle(cycleHead);
+        Solutions.ListNode acyclic = new Solutions.ListNode(1);
+        acyclic.next = new Solutions.ListNode(2);
+        acyclic.next.next = new Solutions.ListNode(3);
+        acyclic.next.next.next = new Solutions.ListNode(4);
+        assert !Solutions.hasCycle(acyclic);
         System.out.println("All DSA tests passed.");
     }
 }
