@@ -67,6 +67,11 @@ public class Main {
         assert !Solutions.containsDuplicate(new int[]{1, 2, 3, 4});
         assert Solutions.containsDuplicate(new int[]{1, 1, 1, 3, 3, 4, 3, 2, 4, 2});
         assert !Solutions.containsDuplicate(new int[]{});
+        assert Solutions.isAnagram("anagram", "nagaram");
+        assert !Solutions.isAnagram("rat", "car");
+        assert Solutions.isAnagram("listen", "silent");
+        assert !Solutions.isAnagram("aacc", "ccac");
+        assert Solutions.isAnagram("", "");
         System.out.println("All DSA tests passed.");
     }
 }
