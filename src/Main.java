@@ -54,6 +54,11 @@ public class Main {
         assert Solutions.singleNumber(new int[]{4, 1, 2, 1, 2}) == 4;
         assert Solutions.singleNumber(new int[]{1}) == 1;
         assert Solutions.singleNumber(new int[]{-3, 5, -3}) == 5;
+        assert Solutions.climbStairs(1) == 1;
+        assert Solutions.climbStairs(2) == 2;
+        assert Solutions.climbStairs(3) == 3;
+        assert Solutions.climbStairs(5) == 8;
+        assert Solutions.climbStairs(10) == 89;
         System.out.println("All DSA tests passed.");
     }
 }

@@ -5,12 +5,12 @@ Data Structures & Algorithms practice in Java — clean solutions with the appro
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
 ## Features
-- 13 placement-level problems solved in plain Java (no external libraries)
+- 14 placement-level problems solved in plain Java (no external libraries)
 - Approach and complexity explained below for every problem
 - Test cases in `Main.java` verify every solution
 
 ## Tech stack
-- Java (collections: HashMap, Arrays, sorting; linked lists; bit manipulation)
+- Java (collections: HashMap, Arrays, sorting; linked lists; bit manipulation; dynamic programming)
 
 ## Problems and approach
 
@@ -29,6 +29,7 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 | 11 | Linked List Cycle | Floyd's tortoise and hare: slow moves one step, fast moves two; if they meet, a cycle exists | O(n) | O(1) |
 | 12 | Majority Element | Boyer-Moore voting: keep a candidate and a counter; increment on match, decrement otherwise, reset candidate when the counter hits zero | O(n) | O(1) |
 | 13 | Single Number | XOR every number: pairs cancel out (`a ^ a = 0`, `a ^ 0 = a`), leaving the one unpaired value | O(n) | O(1) |
+| 14 | Climbing Stairs | Dynamic programming: ways to reach step `n` = ways to reach `n-1` + ways to reach `n-2`; keep only the last two values | O(n) | O(1) |
 
 ## How to run
 ```bash
