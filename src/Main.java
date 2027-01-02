@@ -50,6 +50,10 @@ public class Main {
         assert Solutions.majorityElement(new int[]{2, 2, 1, 1, 1, 2, 2}) == 2;
         assert Solutions.majorityElement(new int[]{1}) == 1;
         assert Solutions.majorityElement(new int[]{5, 5, 5, 1, 2}) == 5;
+        assert Solutions.singleNumber(new int[]{2, 2, 1}) == 1;
+        assert Solutions.singleNumber(new int[]{4, 1, 2, 1, 2}) == 4;
+        assert Solutions.singleNumber(new int[]{1}) == 1;
+        assert Solutions.singleNumber(new int[]{-3, 5, -3}) == 5;
         System.out.println("All DSA tests passed.");
     }
 }

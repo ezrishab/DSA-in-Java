@@ -126,6 +126,12 @@ public class Solutions {
         return candidate;
     }
 
+    public static int singleNumber(int[] nums) {
+        int result = 0;
+        for (int num : nums) result ^= num;
+        return result;
+    }
+
     public static boolean hasCycle(ListNode head) {
         ListNode slow = head, fast = head;
         while (fast != null && fast.next != null) {
