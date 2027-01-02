@@ -59,6 +59,10 @@ public class Main {
         assert Solutions.climbStairs(3) == 3;
         assert Solutions.climbStairs(5) == 8;
         assert Solutions.climbStairs(10) == 89;
+        assert Solutions.firstUniqChar("leetcode") == 0;
+        assert Solutions.firstUniqChar("loveleetcode") == 2;
+        assert Solutions.firstUniqChar("aabb") == -1;
+        assert Solutions.firstUniqChar("z") == 0;
         System.out.println("All DSA tests passed.");
     }
 }
