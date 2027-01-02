@@ -117,6 +117,15 @@ public class Solutions {
         return prev;
     }
 
+    public static int majorityElement(int[] nums) {
+        int candidate = nums[0], count = 0;
+        for (int num : nums) {
+            if (count == 0) candidate = num;
+            count += (num == candidate) ? 1 : -1;
+        }
+        return candidate;
+    }
+
     public static boolean hasCycle(ListNode head) {
         ListNode slow = head, fast = head;
         while (fast != null && fast.next != null) {

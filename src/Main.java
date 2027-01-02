@@ -46,6 +46,10 @@ public class Main {
         acyclic.next.next = new Solutions.ListNode(3);
         acyclic.next.next.next = new Solutions.ListNode(4);
         assert !Solutions.hasCycle(acyclic);
+        assert Solutions.majorityElement(new int[]{3, 2, 3}) == 3;
+        assert Solutions.majorityElement(new int[]{2, 2, 1, 1, 1, 2, 2}) == 2;
+        assert Solutions.majorityElement(new int[]{1}) == 1;
+        assert Solutions.majorityElement(new int[]{5, 5, 5, 1, 2}) == 5;
         System.out.println("All DSA tests passed.");
     }
 }
