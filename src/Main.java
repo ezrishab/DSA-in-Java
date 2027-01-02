@@ -63,6 +63,10 @@ public class Main {
         assert Solutions.firstUniqChar("loveleetcode") == 2;
         assert Solutions.firstUniqChar("aabb") == -1;
         assert Solutions.firstUniqChar("z") == 0;
+        assert Solutions.containsDuplicate(new int[]{1, 2, 3, 1});
+        assert !Solutions.containsDuplicate(new int[]{1, 2, 3, 4});
+        assert Solutions.containsDuplicate(new int[]{1, 1, 1, 3, 3, 4, 3, 2, 4, 2});
+        assert !Solutions.containsDuplicate(new int[]{});
         System.out.println("All DSA tests passed.");
     }
 }

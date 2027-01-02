@@ -5,7 +5,7 @@ Data Structures & Algorithms practice in Java — clean solutions with the appro
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
 ## Features
-- 15 placement-level problems solved in plain Java (no external libraries)
+- 16 placement-level problems solved in plain Java (no external libraries)
 - Approach and complexity explained below for every problem
 - Test cases in `Main.java` verify every solution
 
@@ -31,6 +31,7 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 | 13 | Single Number | XOR every number: pairs cancel out (`a ^ a = 0`, `a ^ 0 = a`), leaving the one unpaired value | O(n) | O(1) |
 | 14 | Climbing Stairs | Dynamic programming: ways to reach step `n` = ways to reach `n-1` + ways to reach `n-2`; keep only the last two values | O(n) | O(1) |
 | 15 | First Unique Character | Count letter frequencies in one pass, then return the first index whose count is exactly 1 | O(n) | O(1) |
+| 16 | Contains Duplicate | Add each value to a HashSet; if a value is already present, a duplicate exists | O(n) | O(n) |
 
 ## How to run
 ```bash
