@@ -72,6 +72,10 @@ public class Main {
         assert Solutions.isAnagram("listen", "silent");
         assert !Solutions.isAnagram("aacc", "ccac");
         assert Solutions.isAnagram("", "");
+        assert Arrays.equals(Solutions.productExceptSelf(new int[]{1, 2, 3, 4}), new int[]{24, 12, 8, 6});
+        assert Arrays.equals(Solutions.productExceptSelf(new int[]{-1, 1, 0, -3, 3}), new int[]{0, 0, 9, 0, 0});
+        assert Arrays.equals(Solutions.productExceptSelf(new int[]{2, 3}), new int[]{3, 2});
+        assert Arrays.equals(Solutions.productExceptSelf(new int[]{5}), new int[]{1});
         System.out.println("All DSA tests passed.");
     }
 }

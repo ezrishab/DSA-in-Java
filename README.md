@@ -5,7 +5,7 @@ Data Structures & Algorithms practice in Java — clean solutions with the appro
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
 ## Features
-- 17 placement-level problems solved in plain Java (no external libraries)
+- 18 placement-level problems solved in plain Java (no external libraries)
 - Approach and complexity explained below for every problem
 - Test cases in `Main.java` verify every solution
 
@@ -33,6 +33,7 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 | 15 | First Unique Character | Count letter frequencies in one pass, then return the first index whose count is exactly 1 | O(n) | O(1) |
 | 16 | Contains Duplicate | Add each value to a HashSet; if a value is already present, a duplicate exists | O(n) | O(n) |
 | 17 | Valid Anagram | Count character frequencies of the first string in a HashMap, then decrement while scanning the second; any missing or exhausted character means not an anagram | O(n) | O(n) |
+| 18 | Product of Array Except Self | Two passes without division: first store the product of everything to the left of each index, then multiply by the running product of everything to the right | O(n) | O(1) extra |
 
 ## How to run
 ```bash
